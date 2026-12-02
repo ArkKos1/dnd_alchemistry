@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-standalone
+dist-server
+data
+tools
+.env
+.git
+.aistudio
+*.log

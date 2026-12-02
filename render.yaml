@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: alchemy-crucible-dnd
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node dist-server/server.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: ./data

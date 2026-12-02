@@ -1,0 +1,6 @@
+{
+  "name": "Алхимический тигель D&D",
+  "description": "Интерактивная гексагональная система алхимии для D&D: выкладывайте паттерны ингредиентов по границам сот, избегайте пересечений и собирайте эффекты от 1 до 5 уровня.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
